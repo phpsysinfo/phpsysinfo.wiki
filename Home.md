@@ -3,8 +3,10 @@
 ## Installation
 
 * [Download a tags](https://github.com/rk4an/phpsysinfo/tags)
+
 * Tracking stable branch with git
  * git clone git@github.com:rk4an/phpsysinfo.git
+
 * Tracking unstable branch with git
  * git clone -b unstable git@github.com:rk4an/phpsysinfo.git
 
