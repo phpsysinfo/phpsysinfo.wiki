@@ -11,3 +11,4 @@
 ## Build
 
 * master [![Build Status](https://secure.travis-ci.org/rk4an/phpsysinfo.png?branch=master)](https://travis-ci.org/rk4an/phpsysinfo)
+* 3.1dev [![Build Status](https://secure.travis-ci.org/rk4an/phpsysinfo.png?branch=3.1dev)](https://travis-ci.org/rk4an/phpsysinfo)
