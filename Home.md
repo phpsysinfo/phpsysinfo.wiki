@@ -3,9 +3,9 @@
 ## Installation
 
 * [Download a tags](https://github.com/rk4an/phpsysinfo/tags)
-* Tracking stable branch with git: `git clone git@github.com:rk4an/phpsysinfo.git`
-* Tracking unstable branch with git: `git clone -b unstable git@github.com:rk4an/phpsysinfo.git`
-* Rename config.php.new into config.php
+* Tracking stable branch with git: `git -b stable clone git@github.com:rk4an/phpsysinfo.git`
+* Tracking master (unstable) branch with git: `git unstable git@github.com:rk4an/phpsysinfo.git`
+* Copy phpsysinfo.ini.new to phpsysinfo.ini
 * Open a web browser
 
 ## Build
