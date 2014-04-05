@@ -10,5 +10,5 @@
 
 ## Build
 
-* stable [![Build Status](https://secure.travis-ci.org/rk4an/phpsysinfo.png?branch=stable)](https://travis-ci.org/phpsysinfo/phpsysinfo)
-* master [![Build Status](https://secure.travis-ci.org/rk4an/phpsysinfo.png?branch=master)](https://travis-ci.org/phpsysinfo/phpsysinfo)
+* stable [![Build Status](https://secure.travis-ci.org/phpsysinfo/phpsysinfo.png?branch=stable)](https://travis-ci.org/phpsysinfo/phpsysinfo)
+* master [![Build Status](https://secure.travis-ci.org/phpsysinfo/phpsysinfo.png?branch=master)](https://travis-ci.org/phpsysinfo/phpsysinfo)
