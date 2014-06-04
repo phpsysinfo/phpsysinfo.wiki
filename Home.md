@@ -9,7 +9,7 @@
 * Copy phpsysinfo.ini.new to phpsysinfo.ini
 * Open the page in a web browser!
 
-## Installation with Docker
+## Docker
 
 * sudo docker.io build -t phpsysinfo github.com/phpsysinfo/phpsysinfo
 * sudo docker.io run -i -p 8080:80 -t phpsysinfo
