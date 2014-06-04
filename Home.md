@@ -2,17 +2,18 @@
 
 ## Installation
 
-* [Download a tags](https://github.com/rk4an/phpsysinfo/tags)
-* Tracking stable branch with git: `git -b stable clone git@github.com:rk4an/phpsysinfo.git`
-* Tracking master (unstable) branch with git: `git unstable git@github.com:rk4an/phpsysinfo.git`
+* [Download a release](https://github.com/phpsysinfo/phpsysinfo/releases)
+* or track stable branch with git: `git -b stable clone git@github.com:rk4an/phpsysinfo.git`
+* or track master (unstable) branch with git: `git git@github.com:rk4an/phpsysinfo.git`
+
 * Copy phpsysinfo.ini.new to phpsysinfo.ini
-* Open a web browser
+* Open the page in a web browser!
 
 ## Installation with Docker
 
 * sudo docker.io build -t phpsysinfo github.com/phpsysinfo/phpsysinfo
 * sudo docker.io run -i -p 8080:80 -t phpsysinfo
-* http://localhost:8080/phpsysinfo/
+* (http://localhost:8080/phpsysinfo/)
 
 ## Build
 
