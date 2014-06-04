@@ -2,7 +2,7 @@
 
 ## Installation
 
-* [Download a release](https://github.com/phpsysinfo/phpsysinfo/releases)
+* [Download lastest release](https://github.com/phpsysinfo/phpsysinfo/releases)
 * or track stable branch with git: `git -b stable clone git@github.com:rk4an/phpsysinfo.git`
 * or track master (unstable) branch with git: `git git@github.com:rk4an/phpsysinfo.git`
 
