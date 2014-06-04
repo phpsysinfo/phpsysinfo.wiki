@@ -8,6 +8,11 @@
 * Copy phpsysinfo.ini.new to phpsysinfo.ini
 * Open a web browser
 
+## Installation with Docker
+
+* sudo docker.io build -t phpsysinfo github.com/phpsysinfo/phpsysinfo
+* sudo docker.io run -i -p 8080:80 -t phpsysinfo
+
 ## Build
 
 * stable [![Build Status](https://secure.travis-ci.org/phpsysinfo/phpsysinfo.png?branch=stable)](https://travis-ci.org/phpsysinfo/phpsysinfo)
