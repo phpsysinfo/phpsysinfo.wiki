@@ -13,7 +13,7 @@
 
 * sudo docker build -t phpsysinfo github.com/phpsysinfo/phpsysinfo
 * sudo docker run -i -p 8080:80 -t phpsysinfo
-***!!!or!!!***
+**or**
 * sudo docker run -d -p 8080:80 -t phpsysinfo
 * [http://localhost:8080/phpsysinfo/](http://localhost:8080/phpsysinfo/)
 
