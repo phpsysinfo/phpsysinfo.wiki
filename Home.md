@@ -3,8 +3,8 @@
 ## Installation
 
 * [Download latest release](https://github.com/phpsysinfo/phpsysinfo/releases)
-* or track stable branch with git: `git -b stable clone git@github.com:rk4an/phpsysinfo.git`
-* or track master (unstable) branch with git: `git git@github.com:rk4an/phpsysinfo.git`
+* or track stable branch with git: `git -b stable clone git@github.com:phpsysinfo/phpsysinfo.git`
+* or track master (unstable) branch with git: `git git@github.com:phpsysinfo/phpsysinfo.git`
 
 * Copy phpsysinfo.ini.new to phpsysinfo.ini
 * Open the page in a web browser!
