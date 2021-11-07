@@ -3,15 +3,15 @@
 ## Installation
 
 * [Download latest release](https://github.com/phpsysinfo/phpsysinfo/releases)
-* or track stable branch with git: `git -b stable clone git@github.com:phpsysinfo/phpsysinfo.git`
-* or track master (unstable) branch with git: `git git@github.com:phpsysinfo/phpsysinfo.git`
+* or track stable branch with git: `git clone -b stable git@github.com:phpsysinfo/phpsysinfo.git` or `git clone -b stable https://github.com/phpsysinfo/phpsysinfo.git`
+* or track main (unstable) branch with git: `git clone git@github.com:phpsysinfo/phpsysinfo.git` or `git clone https://github.com/phpsysinfo/phpsysinfo.git`
 
 * Copy phpsysinfo.ini.new to phpsysinfo.ini
 * Open the page in a web browser!
 
 ## Docker
 
-* `sudo docker build -t phpsysinfo github.com/phpsysinfo/phpsysinfo`
+* `sudo docker build -t phpsysinfo github.com/phpsysinfo/phpsysinfo#main`
 * `sudo docker run -i -p 8080:80 -t phpsysinfo`
 * go to [http://localhost:8080/phpsysinfo/](http://localhost:8080/phpsysinfo/)
 
