@@ -3,8 +3,10 @@
 ## Installation
 
 * [Download latest release](https://github.com/phpsysinfo/phpsysinfo/releases)
-* or track stable branch with git: `git clone -b stable git@github.com:phpsysinfo/phpsysinfo.git` or `git clone -b stable https://github.com/phpsysinfo/phpsysinfo.git`
-* or track main (unstable) branch with git: `git clone git@github.com:phpsysinfo/phpsysinfo.git` or `git clone https://github.com/phpsysinfo/phpsysinfo.git`
+* or track stable branch with git: `git clone -b stable git@github.com:phpsysinfo/phpsysinfo.git`
+  or `git clone -b stable https://github.com/phpsysinfo/phpsysinfo.git`
+* or track main (unstable) branch with git: `git clone git@github.com:phpsysinfo/phpsysinfo.git`
+  or `git clone https://github.com/phpsysinfo/phpsysinfo.git`
 
 * Copy phpsysinfo.ini.new to phpsysinfo.ini
 * Open the page in a web browser!
